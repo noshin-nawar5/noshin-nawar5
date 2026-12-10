@@ -22,10 +22,10 @@ jobs:
         uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
-          user: gargibhardwaj24
+          user: noshin-nawar5
           filename: assets/metrics.isocalendar.svg
           base: ""
-          config_timezone: Asia/Kolkata
+          config_timezone: Asia/Dhaka
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
 
@@ -36,10 +36,10 @@ jobs:
         uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
-          user: gargibhardwaj24
+          user: noshin-nawar5
           filename: assets/metrics.habits.svg
           base: ""
-          config_timezone: Asia/Kolkata
+          config_timezone: Asia/Dhaka
           plugin_habits: yes
           plugin_habits_from: 200
           plugin_habits_days: 14
@@ -54,10 +54,10 @@ jobs:
         uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
-          user: gargibhardwaj24
+          user: noshin-nawar5
           filename: assets/metrics.languages.svg
           base: ""
-          config_timezone: Asia/Kolkata
+          config_timezone: Asia/Dhaka
           plugin_languages: yes
           plugin_languages_details: bytes-size, percentage
           plugin_languages_limit: 8
@@ -72,10 +72,10 @@ jobs:
         uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
-          user: gargibhardwaj24
+          user: noshin-nawar5
           filename: assets/metrics.achievements.svg
           base: ""
-          config_timezone: Asia/Kolkata
+          config_timezone: Asia/Dhaka
           plugin_achievements: yes
           plugin_achievements_threshold: C
           plugin_achievements_secrets: yes
